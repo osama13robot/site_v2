@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>أخبار تقنية يومية - Daily Tech News</title>
+        <description>آخر الأخبار التقنية من TechCrunch مترجمة للعربية</description>
+        <link>https://yourdomain.github.io/</link>
+        <language>ar</language>
+        <lastBuildDate>Sat, 20 Sep 2025 22:40:00 +0000</lastBuildDate>
+
+        <item>
+            <title>أخبار تقنية محدثة يومياً</title>
+            <description>موقعنا يقدم آخر الأخبار التقنية من TechCrunch مترجمة للعربية بالذكاء الاصطناعي</description>
+            <link>https://yourdomain.github.io/</link>
+            <pubDate>Sat, 20 Sep 2025 22:40:00 +0000</pubDate>
+            <dc:creator>أخبار تقنية يومية</dc:creator>
+        </item>
+    </channel>
+</rss>
